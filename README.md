@@ -1,4 +1,4 @@
-# MAC · mixed100
+# MAC
 
 MAC generates protected images for research on resistance to diffusion-based personalization after purification. This repository contains the **mixed100** implementation for one NVIDIA GPU.
 
