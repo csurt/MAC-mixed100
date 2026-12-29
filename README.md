@@ -4,7 +4,7 @@ MAC generates protected images for research on resistance to diffusion-based per
 
 ## Running on a 24 GB GPU
 
-This configuration targets a single **GeForce RTX 4090 (24 GB)**. We tested four 512 × 512 images on an RTX PRO 6000 Blackwell. 
+This configuration targets a single **GeForce RTX 4090 (24 GB)**.
 
 - **GPU memory:** PyTorch peaked at **17.52 GiB allocated** and **20.66 GiB reserved** over two outer iterations, including model loading and training, with a 21 GiB allocator limit.
 - **Runtime:** The second protection update took **35.6 seconds** for the four-image batch in a separate run without the allocator limit.
